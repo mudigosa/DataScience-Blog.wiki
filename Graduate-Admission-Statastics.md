@@ -11,6 +11,7 @@ First, here’s a linear regression model algorithm implemented for graduate adm
 Questions
 
 a) What are the top 100 students with highest number of TOEFL Scores ? Top 100 students with highest TOEFL Scores are displayed using pandas code.
+![](https://user-images.githubusercontent.com/17229211/56319597-25ae1180-6130-11e9-9e95-5f64ec38b374.png)
 
 b) What are the top 100 students with highest number of GRE ? Top 100 students with highest GRE Scores are displayed using pandas code.
 
