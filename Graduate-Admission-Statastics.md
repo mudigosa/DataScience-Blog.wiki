@@ -50,6 +50,7 @@ g) Rank Chance of Admit based on percentiles of GRE Score,CGPA,TOEL SCORE,SOP,LO
 Linear Regression model algorithm is applied on data and patterns are observed using heat map visualization. These show clearly the parameters that affect the chances of admission.
 
 ![](https://user-images.githubusercontent.com/17229211/56321162-e255a200-6133-11e9-9e60-787cd9ce130b.png)
+![](https://user-images.githubusercontent.com/17229211/56258117-783dee00-609c-11e9-84ed-d1c646eccd88.png)
 
 **Conclusion**
 
