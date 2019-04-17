@@ -10,22 +10,30 @@ First, here’s a linear regression model algorithm implemented for graduate adm
 
 Questions
 
-a) What are the top 100 students with highest number of TOEFL Scores ? Top 100 students with highest TOEFL Scores are displayed using pandas code.
+a) What are the top 100 students with highest number of TOEFL Scores ? 
+Top 100 students with highest TOEFL Scores are displayed using pandas code.
 ![](https://user-images.githubusercontent.com/17229211/56319597-25ae1180-6130-11e9-9e95-5f64ec38b374.png)
 
-b) What are the top 100 students with highest number of GRE ? Top 100 students with highest GRE Scores are displayed using pandas code.
+b) What are the top 100 students with highest number of GRE ? \
+Top 100 students with highest GRE Scores are displayed using pandas code.
 ![](https://user-images.githubusercontent.com/17229211/56319952-05328700-6131-11e9-8919-1e71e3cc67a7.png)
 
-c) GRE SCORES that have highest chances of admission ? Bar Chart is visualized with chance of admission on x-axis and GRE Score on Y Axis which displays top GRE scores that have high chances of admission
+c) GRE SCORES that have highest chances of admission ?
+Bar Chart is visualized with chance of admission on x-axis and GRE Score on Y Axis which displays top GRE scores that have high chances of admission
 ![](https://user-images.githubusercontent.com/17229211/56320463-40818580-6132-11e9-989b-dfe0c694e64f.png)
 
-d) University Ratings that have highest chances of admission ? Bar Chart is visualized with chance of admission on x-axis and University Ratings on Y Axis which displays top University Rating that have high chances of admission
+d) University Ratings that have highest chances of admission ? 
+Bar Chart is visualized with chance of admission on x-axis and University Ratings on Y Axis which displays top University Rating that have high chances of admission
 
 ![](https://user-images.githubusercontent.com/17229211/56321028-8a1ea000-6133-11e9-84b6-e1e109b42624.png)
-e) Chance of Admit with Average GRE Scores Average GRE Score of students along with chance of admit are displayed using pandas code.
+e) Chance of Admit with Average GRE Scores
+Average GRE Score of students along with chance of admit are displayed using pandas code.
 ![](https://user-images.githubusercontent.com/17229211/56320272-c6e99780-6131-11e9-9b74-e9c5419a427b.png)
 
-f) University Rating with Average GRE Scores Average GRE Score of students along with University Rating are displayed using pandas code.
+f) University Rating with Average GRE Scores 
+Average GRE Score of students along with University Rating are displayed using pandas code.
 ![](https://user-images.githubusercontent.com/17229211/56319979-1a0f1a80-6131-11e9-9fec-dab78c0786e7.png)
 
-g) Rank Chance of Admit based on percentiles of GRE Score,CGPA,TOEL SCORE,SOP,LOR,RESEARCH Linear Regression model algorithm is applied on data and patterns are observed using heat map visualization. These show clearly the parameters that affect the chances of admission.
+g) Rank Chance of Admit based on percentiles of GRE Score,CGPA,TOEL SCORE,SOP,LOR,RESEARCH 
+Linear Regression model algorithm is applied on data and patterns are observed using heat map visualization. These show clearly the parameters that affect the chances of admission.
+![](https://user-images.githubusercontent.com/17229211/56321162-e255a200-6133-11e9-9e60-787cd9ce130b.png)
