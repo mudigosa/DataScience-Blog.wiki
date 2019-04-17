@@ -52,5 +52,6 @@ Linear Regression model algorithm is applied on data and patterns are observed u
 ![](https://user-images.githubusercontent.com/17229211/56321162-e255a200-6133-11e9-9e60-787cd9ce130b.png)
 
 **Conclusion**
+
 The students who has managed to score high GRE,great research skills along with very good SOP will get admission into 
 good graduate schools
