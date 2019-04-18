@@ -1,4 +1,5 @@
-## Graduate Admissions ![](https://user-images.githubusercontent.com/17229211/56336962-b0166580-6170-11e9-8449-422306ce49b2.png)
+## Graduate Admissions  
+![](https://user-images.githubusercontent.com/17229211/56336962-b0166580-6170-11e9-8449-422306ce49b2.png)
 Here comes the Fall Semester where deadline is approaching for students to figure out their Graduate schools. Chances of admission into top graduate schools are highly affected by various factors like GRE, University Rating, SOP, LOR, TOEFL, CGPA and Research. Every factor plays a crucial role in getting them an admission. Students start giving GRE AND TOEFL exams ahead of this semester. Technical Research papers play an important role in getting them a best graduate school. I started writing this blog over the summer time, I realized many of my friends are looking for graduate admissions. Each school has their own websites notified deadlines to students along with detailed requirements to get an admission. This helped them to plan better in various aspects of getting admissions.
 
 ## **General Graduate Admission Trends**
